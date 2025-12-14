@@ -1,0 +1,9 @@
+[project]
+name = "kafka-demo"
+version = "0.1.0"
+description = "Tiny little kafka example. One kafka server, with a producer and consumer. Each a separate container representing a more request-based architectire. Just run `docker compose up` from the terminal to test."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "kafka-python>=2.3.0",
+]
